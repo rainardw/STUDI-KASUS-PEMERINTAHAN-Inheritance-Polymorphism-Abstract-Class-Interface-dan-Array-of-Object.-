@@ -19,3 +19,5 @@ Semua subclass melakukan overriding pada metode abstrak bekerja() dan laporan().
 
 5. Array of Object
 Program menggunakan array Pejabat[] untuk menampung objek dari berbagai subclass, menunjukkan penerapan polymorphism pada struktur data.
+
+<img width="866" height="385" alt="class diagram PBO" src="https://github.com/user-attachments/assets/809d96c6-7ac3-41ee-81c4-f0dff18f1533" />
